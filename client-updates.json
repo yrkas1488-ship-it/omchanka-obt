@@ -8,11 +8,11 @@
     "sha256": "c2f104ebb1d5e3b151d601627e81f7e3bca691ad9883b1f4f006652e37e3bbe2"
   },
   "windows": {
-    "build": 20,
-    "version": "0.1.1.7",
-    "url": "https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.7/Aether-Windows-x64.zip",
-    "notes": "Исправлены повторное подключение при выключении Windows и зависание при запросе прав администратора после сбоя.",
-    "sha256": "b11f01749139ad9be99d44d9c63b642c415ebad0ae01e0233a63f3b1ede2a11e"
+    "build": 21,
+    "version": "0.1.1.7 HF1",
+    "url": "https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.7-hf1/Aether-Windows-x64.zip",
+    "notes": "Восстановление TUN после серии сетевых ошибок 10051 и 10065 при неизменном IP и шлюзе. Проверка ключа больше не задерживает контроль сети.",
+    "sha256": "d6f65ea0fd982a2c948584bb988f06dfe189052d4b36e5e3f86c2300784219a5"
   },
   "panel": {
     "version": "0.1.1.6",
