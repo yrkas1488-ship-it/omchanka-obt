@@ -8,11 +8,11 @@
     "sha256": "c2f104ebb1d5e3b151d601627e81f7e3bca691ad9883b1f4f006652e37e3bbe2"
   },
   "windows": {
-    "build": 19,
-    "version": "0.1.1.6",
-    "url": "https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.6/Aether-Windows-x64.zip",
-    "notes": "Текущая скорость скачивания/отдачи и расход трафика за сеанс. Прямые маршруты и TLS-паддинг не учитываются.",
-    "sha256": "00778dac9bfd46c8e68053d97b004b80d26004a7ccf4e96e4502fd9ff275f291"
+    "build": 20,
+    "version": "0.1.1.7",
+    "url": "https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.7/Aether-Windows-x64.zip",
+    "notes": "Исправлены повторное подключение при выключении Windows и зависание при запросе прав администратора после сбоя.",
+    "sha256": "b11f01749139ad9be99d44d9c63b642c415ebad0ae01e0233a63f3b1ede2a11e"
   },
   "panel": {
     "version": "0.1.1.6",
