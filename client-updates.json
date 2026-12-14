@@ -8,11 +8,11 @@
     "sha256": "c2f104ebb1d5e3b151d601627e81f7e3bca691ad9883b1f4f006652e37e3bbe2"
   },
   "windows": {
-    "build": 22,
-    "version": "0.1.1.8",
-    "url": "https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8/Aether-Windows-x64.zip",
-    "notes": "Защита при смене адаптера и обезличенный отчёт по умолчанию.",
-    "sha256": "e9b29c9afd757a23b593bf9912ee48f4b073839c24834f40d95f0ddf320124ab"
+    "build": 23,
+    "version": "0.1.1.8 HF1",
+    "url": "https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8-hf1/Aether-Windows-x64.zip",
+    "notes": "GeoIP RU для TCP и UDP: при отсутствии физического IPv6 российский IPv6 переходит на прямой IPv4 того же домена только после проверки российского IPv4 по базе GeoIP.",
+    "sha256": "01a4a9d497c9bcf230015d81621dcedf47ee5eb32d3ba6501245cacf10a8e278"
   },
   "panel": {
     "version": "0.1.1.8",

@@ -7,9 +7,9 @@
 | Что нужно | Скачать |
 |---|---|
 | Android ARM64 · 0.1.1.6 | [APK](https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.6/Aether-Android-arm64.apk) |
-| Windows x64 · 0.1.1.8 | [Переносимый ZIP](https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8/Aether-Windows-x64.zip) |
-| Исходники панели и клиентов | [Исходники](https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8/omchanka-source.zip) |
-| Проверка файлов | [SHA256SUMS.txt](https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8/SHA256SUMS.txt) |
+| Windows x64 · 0.1.1.8 HF1 | [Переносимый ZIP](https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8-hf1/Aether-Windows-x64.zip) |
+| Исходники панели и клиентов | [Исходники](https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8-hf1/omchanka-source.zip) |
+| Проверка файлов | [SHA256SUMS.txt](https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8-hf1/SHA256SUMS.txt) |
 
 ## Установка и переход на 0.1.1.8
 
@@ -22,6 +22,10 @@
 Для ручного выбора адреса и портов замените последний вызов на `bash "$f" --custom`. Новая установка выводит пароль один раз. Сохраните его в менеджере паролей. Для сброса выполните `omchanka reset`. При обновлении старый файл `/root/omchanka-access.txt` может остаться на сервере.
 
 Начиная с 0.1.1.8 команда `omchanka update` проверяет подпись установщика закреплённым ключом и отклоняет старые версии. Установщик сверяет подпись списка SHA-256, версию и хеш Linux-архива перед распаковкой. Перезапуск прерывает активные подключения. [Открытый ключ](release.pem) · [Подпись списка файлов](https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8/SHA256SUMS.txt.sig)
+
+## Windows 0.1.1.8 HF1
+
+GeoIP RU для TCP и UDP: при отсутствии физического IPv6 российский IPv6 переходит на прямой IPv4 того же домена только после проверки российского IPv4 по базе GeoIP. При отсутствии подходящей записи используется туннель.
 
 ## Что изменилось в 0.1.1.8
 
