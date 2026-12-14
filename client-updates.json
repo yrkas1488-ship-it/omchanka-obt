@@ -8,14 +8,14 @@
     "sha256": "c2f104ebb1d5e3b151d601627e81f7e3bca691ad9883b1f4f006652e37e3bbe2"
   },
   "windows": {
-    "build": 21,
-    "version": "0.1.1.7 HF1",
-    "url": "https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.7-hf1/Aether-Windows-x64.zip",
-    "notes": "Восстановление TUN после серии сетевых ошибок 10051 и 10065 при неизменном IP и шлюзе. Проверка ключа больше не задерживает контроль сети.",
-    "sha256": "d6f65ea0fd982a2c948584bb988f06dfe189052d4b36e5e3f86c2300784219a5"
+    "build": 22,
+    "version": "0.1.1.8",
+    "url": "https://github.com/yrkas1488-ship-it/omchanka-obt/releases/download/v0.1.1.8/Aether-Windows-x64.zip",
+    "notes": "Защита при смене адаптера и обезличенный отчёт по умолчанию.",
+    "sha256": "e9b29c9afd757a23b593bf9912ee48f4b073839c24834f40d95f0ddf320124ab"
   },
   "panel": {
-    "version": "0.1.1.6",
-    "notes": "Активные соединения и текущий расход по ключу, последний IP и время успешного подключения; автообновление списка."
+    "version": "0.1.1.8",
+    "notes": "Проверка подписей обновлений. Однократный вывод пароля при новой установке."
   }
 }

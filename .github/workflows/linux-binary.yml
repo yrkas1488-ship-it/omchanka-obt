@@ -4,7 +4,7 @@ on:
     inputs:
       tag:
         required: true
-        default: v0.1.1.5
+        default: v0.1.1.8
         type: string
 permissions:
   contents: write
@@ -43,7 +43,7 @@ jobs:
           rustup target add ${{ matrix.target }}
       - name: Test native Linux binaries and authentication
         working-directory: source
-        run: cargo test --locked --lib --bin omchanka --test integration
+        run: cargo test --locked --lib --bin omchanka --test integration -- --test-threads=1
       - name: Build static release
         working-directory: source
         env:
